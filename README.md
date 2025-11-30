@@ -9,7 +9,7 @@ Membangun pipeline Machine Learning yang mampu:
 3. Melatih model Ensemble (Linear Regression + Random Forest).
 4. Melakukan Recursive Forecasting untuk prediksi jangka panjang.
 
-## 🛠️ Tech Stack
+## Tech Stack
 - **Python**: Bahasa pemrograman utama.
 - **Streamlit**: Framework untuk Dashboard Web Interaktif.
 - **Scikit-Learn**: Library Machine Learning.
