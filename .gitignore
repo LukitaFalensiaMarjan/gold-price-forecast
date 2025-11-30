@@ -1,0 +1,6 @@
+# File yang harus diabaikan oleh Git:
+
+venv/
+__pycache__/
+.DS_Store
+*.pyc
